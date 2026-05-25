@@ -1,6 +1,15 @@
 vim.pack.add({ 'https://github.com/nvim-mini/mini.nvim' })
 require('mini.cmdline').setup()
-require('mini.files').setup()
+require('mini.files').setup({
+    windows = {
+        preview = true,
+        width_preview = 50,
+    }
+})
+vim.keymap.set('n', '<leader>ef', function()
+    MiniFiles.open(vim.api.nvim_buf_get_name(0), false)
+end, {})
+
 require('mini.notify').setup()
 require('mini.diff').setup()
 require('mini.git').setup()
