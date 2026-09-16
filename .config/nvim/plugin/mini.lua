@@ -1,4 +1,9 @@
 vim.pack.add({ 'https://github.com/nvim-mini/mini.nvim' })
+
+-- Remap bd to use bufremove
+MiniBufRemove = require('mini.bufremove')
+vim.keymap.set('c', 'bd', MiniBufRemove.delete)
+
 require('mini.cmdline').setup()
 require('mini.files').setup({
     windows = {
@@ -30,7 +35,8 @@ vim.keymap.set('n', '<leader>fb', function()
             close_buffer = {
                 char = '<C-d>',
                 func = function()
-                    vim.api.nvim_buf_delete(MiniPick.get_picker_matches().current.bufnr, {})
+                    MiniBufRemove.delete(MiniPick.get_picker_matches().current.bufnr, {})
+                    MiniPick.refresh()
                 end
             }
         }
