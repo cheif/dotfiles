@@ -73,6 +73,7 @@ vim.api.nvim_create_autocmd('LspAttach', {
     callback = function(args)
         vim.keymap.set('n', 'K', vim.lsp.buf.hover, opts)
         vim.keymap.set('n', 'gd', vim.lsp.buf.definition, opts)
+        vim.keymap.set('n', 'ga', vim.lsp.buf.definition, opts)
         vim.keymap.set('n', '<space>f', function()
             vim.lsp.buf.format { async = true }
         end, opts)
@@ -80,7 +81,7 @@ vim.api.nvim_create_autocmd('LspAttach', {
 })
 vim.api.nvim_create_autocmd('BufWritePre', {
     callback = function()
-        vim.lsp.buf.format()
+        -- vim.lsp.buf.format()
     end
 })
 
