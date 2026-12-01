@@ -35,8 +35,9 @@ vim.keymap.set('n', '<leader>fb', function()
             close_buffer = {
                 char = '<C-d>',
                 func = function()
-                    MiniBufRemove.delete(MiniPick.get_picker_matches().current.bufnr, {})
-                    MiniPick.refresh()
+                    for i, buffer in pairs(MiniPick.get_picker_matches().marked) do
+                        MiniBufRemove.delete(buffer.bufnr)
+                    end
                 end
             }
         }
