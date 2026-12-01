@@ -1,32 +1,8 @@
 {
   "plugins": {
-    "FixCursorHold.nvim": {
-      "rev": "1900f89dc17c603eec29960f57c00bd9ae696495",
-      "src": "https://github.com/antoinemadec/FixCursorHold.nvim"
-    },
     "mini.nvim": {
       "rev": "44657837c7338e52727facc85c1d95bec1f6bd7c",
       "src": "https://github.com/nvim-mini/mini.nvim"
-    },
-    "neotest": {
-      "rev": "ad991822b7076b1d940b33a9d6d0d30416d5df81",
-      "src": "https://github.com/nvim-neotest/neotest"
-    },
-    "neotest-golang": {
-      "rev": "f0ba097d4af098c036aac24cd647480d0d301ad2",
-      "src": "https://github.com/fredrikaverpil/neotest-golang"
-    },
-    "neotest-gradle": {
-      "rev": "88b7bde8416c14bc094cc4b6a900d13c6ea6bd3c",
-      "src": "https://github.com/weilbith/neotest-gradle"
-    },
-    "neotest-java": {
-      "rev": "2aa2d5ff228bea6242eda27c83d431b909925690",
-      "src": "https://github.com/rcasia/neotest-java"
-    },
-    "neotest-swift-testing": {
-      "rev": "04b6ae2d16b811bbd5a17cc22c90642cc6555c97",
-      "src": "https://github.com/mmllr/neotest-swift-testing"
     },
     "nui.nvim": {
       "rev": "de740991c12411b663994b2860f1a4fd0937c130",
@@ -40,10 +16,6 @@
       "rev": "a4ed4e761c400849e8c9f8bda33e5083f890268c",
       "src": "https://github.com/neovim/nvim-lspconfig"
     },
-    "nvim-nio": {
-      "rev": "21f5324bfac14e22ba26553caf69ec76ae8a7662",
-      "src": "https://github.com/nvim-neotest/nvim-nio"
-    },
     "nvim-treesitter": {
       "rev": "4916d6592ede8c07973490d9322f187e07dfefac",
       "src": "https://github.com/nvim-treesitter/nvim-treesitter",
@@ -52,10 +24,6 @@
     "orgmode": {
       "rev": "4f02f19b3c9a740828befb51c3d33b3be7aa2e2b",
       "src": "https://github.com/nvim-orgmode/orgmode"
-    },
-    "plenary.nvim": {
-      "rev": "74b06c6c75e4eeb3108ec01852001636d85a932b",
-      "src": "https://github.com/nvim-lua/plenary.nvim"
     },
     "solarized.nvim": {
       "rev": "a8085e29883ddcfb39bd46197eb32ef00df05368",
