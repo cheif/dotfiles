@@ -24,7 +24,6 @@
     cmd = "nvim -d \"$LOCAL\" \"$REMOTE\""
 
 [init]
-    templatedir = ~/.git/templates/
 	defaultBranch = main
 [core]
 	editor = nvim
