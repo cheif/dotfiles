@@ -61,6 +61,12 @@ vim.lsp.config('sourcekit', {
 vim.lsp.enable('gopls')
 vim.lsp.enable('clangd')
 vim.lsp.enable('rust_analyzer')
+vim.lsp.config['kotlin-lsp'] = {
+    cmd = { 'kotlin-lsp', '--stdio' },
+    filetypes = { 'kotlin' },
+    root_markers = { 'build.gradle', 'build.gradle.kts', 'settings.gradle.kts' }
+}
+vim.lsp.enable('kotlin-lsp')
 
 vim.api.nvim_create_autocmd('LspAttach', {
     desc = 'LSP Actions',
