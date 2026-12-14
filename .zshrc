@@ -14,7 +14,6 @@ plugins=(git brew docker httpie gh)
 
 export EDITOR=nvim
 export REPORTTIME=20
-export TERM=screen-256color
 export HISTFILE=~/.zsh_history
 export HISTSIZE=1000000
 export SAVEHIST=$HISTSIZE
